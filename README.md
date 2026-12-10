@@ -52,3 +52,7 @@ MCA – Python Mini Project
 
 ### 📚 Conclusion
 This project helps understand Instagram performance through data analysis and visualization using Python libraries.
+
+## 📊 Dashboard Preview
+
+![Instagram Dashboard](instagram_dashboard.png)
